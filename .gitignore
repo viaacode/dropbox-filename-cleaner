@@ -1,0 +1,3 @@
+problems.csv
+*.log.csv
+__pycache__/
